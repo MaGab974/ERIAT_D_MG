@@ -1,4 +1,4 @@
-const PCLOUD_TOKEN = "h6UKiVZywNWZ8rDV1KDp1oblGjbRAy7EhmULGGYk";
+const PCLOUD_TOKEN = "bEkd0kZywNWZvFjc9JfsxAQ75BUksxeVfL6Gf6zy";
 const PCLOUD_FOLDER_ID = 24807562850;
 let pcloudUploadPromise = null;
 const urlParams = new URLSearchParams(window.location.search);
